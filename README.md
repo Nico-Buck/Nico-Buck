@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Nico, IT System Technician at voestalpine AG, Austria">
+  <img src="assets/header-light.svg" width="100%" alt="Nico, IT System Technician, Austria">
 </picture>
 
 I keep enterprise infrastructure running at scale and build small tools that take repetitive work off the table.
